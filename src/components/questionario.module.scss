@@ -1,0 +1,136 @@
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3e5f5;
+  position: relative; 
+  font-family: Arial, sans-serif;
+  
+}
+
+.form {
+  background: white;
+  padding: 40px;
+  border-radius: 15px; 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  border: 1px solid #d1c4e9;
+
+  h1 {
+    color: #673ab7;
+    margin-bottom: 35px;
+    font-size: 2rem; 
+    text-transform: uppercase;
+  }
+}
+
+.questionBlock {
+  text-align: left;
+  margin-bottom: 25px;
+
+  label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600; 
+    color: #333;
+  }
+
+  textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    min-height: 120px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+      border-color: #673ab7;
+      box-shadow: 0 0 5px rgba(103, 58, 183, 0.5); 
+      outline: none;
+    }
+  }
+}
+
+.submitButton {
+  background-color: #673ab7;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem; 
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s;
+  width: 100%;
+  
+  &:hover {
+    background-color: #9575cd;
+  }
+  
+  &:active {
+    transform: scale(0.98); 
+  }
+}
+
+.warning {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #e91e63;
+  font-style: italic;
+}
+
+
+.jumpscareOverlay {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: black; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; 
+}
+
+.jumpscareImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+  animation: zoom-in 0.1s ease-out forwards; 
+}
+
+.resetButton {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  z-index: 1001;
+  transition: background-color 0.3s;
+  
+  &:hover {
+    background: #c2185b;
+  }
+}
+
+@keyframes zoom-in {
+  from {
+    transform: scale(0.1);
+    opacity: 0.1;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
